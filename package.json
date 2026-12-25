@@ -21,7 +21,7 @@
   },
   "prettier": "@solvro/config/prettier",
   "devDependencies": {
-    "@next/eslint-plugin-next": "^16.2.9",
+    "@next/eslint-plugin-next": "^16.5.3",
     "@solvro/config": "^2.3.4",
     "@types/node": "~26.6.12",
     "eslint": "^9.39.4",
